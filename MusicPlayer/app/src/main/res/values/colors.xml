@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#121212</color>
+    <color name="white">#FFFFFF</color>
+    <color name="cardview_color">#24243E</color>
+    <color name="pink">#EC4899</color>
+    <color name="purple">#A855F7</color>
+    <color name="dark_bg">#0F0C29</color>
+
+</resources>

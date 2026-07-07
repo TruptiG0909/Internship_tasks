@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:title="Home"
+        app:showAsAction="always"
+        android:icon="@drawable/home_icon"
+        android:id="@+id/menuHomeBottom"
+        />
+
+    <item
+        android:title="Profile"
+        app:showAsAction="always"
+        android:icon="@drawable/profile_icon"
+        android:id="@+id/menuProfileBottom"/>
+    <item
+        android:title="Settings"
+        app:showAsAction="always"
+        android:icon="@drawable/settings_icon"
+        android:id="@+id/menuSettingsBottom"/>
+</menu>

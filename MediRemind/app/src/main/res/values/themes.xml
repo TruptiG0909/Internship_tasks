@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.MediRemind"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+    </style>
+
+    <style
+        name="ShowActionBar"
+        parent="Theme.Material3.DayNight">
+
+    </style>
+
+    <style name="Theme.MediRemind"
+        parent="Base.Theme.MediRemind" />
+
+</resources>

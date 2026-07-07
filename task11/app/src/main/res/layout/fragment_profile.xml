@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Fragments.ProfileFragment">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="40dp"
+            android:layout_gravity="center"
+            >
+
+            <LinearLayout
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <!-- TODO: Update blank fragment layout -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Edit Profile"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:layout_marginVertical="20dp"
+                    />
+
+                <EditText
+                    android:id="@+id/etFragmentUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:drawableLeft="@drawable/user_icon"
+                    android:drawableTint="@color/orange"
+                    android:layout_margin="20dp"
+                    android:drawablePadding="10dp"
+
+                    />
+
+                <EditText
+                    android:id="@+id/etFragmentEmailID"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:drawableLeft="@drawable/email_icon"
+                    android:drawablePadding="10dp"
+                    android:layout_margin="20dp"
+                    />
+
+                <EditText
+                    android:id="@+id/etFragmentPhoneNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:drawableLeft="@drawable/phone_call_icon"
+                    android:drawableTint="@color/orange"
+                    android:layout_margin="20dp"
+                    android:drawablePadding="10dp"
+                    />
+                <EditText
+                    android:id="@+id/etFragmentPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="20dp"
+                    android:drawablePadding="10dp"
+                    android:drawableLeft="@drawable/confir_password_icon"
+                    android:drawableTint="@color/blue"
+                    />
+
+                <Button
+                    android:id="@+id/btnFragmentSaveChanges"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Save Changes"
+                    android:layout_marginHorizontal="90dp"
+                    android:backgroundTint="@color/orange"
+                    android:layout_marginVertical="20dp"
+                    />
+
+
+            </LinearLayout>
+
+
+        </androidx.cardview.widget.CardView>
+
+</FrameLayout>

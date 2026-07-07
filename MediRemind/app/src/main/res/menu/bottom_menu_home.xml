@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuBottomMenuHome"
+        android:title="Home"
+        android:icon="@drawable/home_icon"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menuBottomMenuAddMedicine"
+        android:title="Add"
+        android:icon="@drawable/add_medicine_icon"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/menuBottomMenuHistory"
+        android:title="History"
+        android:icon="@drawable/history_icon"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/menuBottomMenuSetting"
+        android:title="Settings"
+        android:icon="@drawable/settings_icon"
+        app:showAsAction="always"/>
+
+</menu>

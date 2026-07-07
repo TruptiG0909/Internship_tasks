@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Registration_Activity"
+    >
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="40dp"
+        android:layout_margin="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_margin="15dp"
+            >
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sign Up"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:layout_margin="15dp"
+                android:gravity="center"
+                />
+            <EditText
+                android:id="@+id/etRegistration_username"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:drawableLeft="@drawable/profile_icon"
+                android:hint="Create Username"
+                android:drawablePadding="10dp"
+                android:layout_margin="15dp"
+                android:inputType="textPersonName"
+                />
+
+            <EditText
+                android:id="@+id/etRegistration_EmailID"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:drawableLeft="@drawable/email_icon"
+                android:drawableTint="@color/orange"
+                android:hint="Enter Email ID"
+                android:drawablePadding="10dp"
+                android:layout_margin="15dp"
+                android:inputType="textEmailAddress"
+                />
+
+            <EditText
+                android:id="@+id/etRegistration_Phone"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:drawableLeft="@drawable/phone_call_icon"
+                android:drawableTint="@color/orange"
+                android:drawablePadding="10dp"
+                android:hint="Enter Phone Number"
+                android:layout_margin="15dp"
+                android:inputType="phone"
+                android:maxLength="10"
+                />
+            <EditText
+                android:id="@+id/etRegistration_Password"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:drawablePadding="10dp"
+                android:drawableLeft="@drawable/password_icon"
+                android:inputType="textPassword"
+                android:layout_margin="15dp"
+                android:hint="Password"/>
+
+            <EditText
+                android:id="@+id/etRegistration_ConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:drawablePadding="10dp"
+                android:drawableLeft="@drawable/confir_password_icon"
+                android:inputType="textPassword"
+                android:layout_margin="15dp"
+                android:hint="Confirm Password"/>
+
+            <CheckBox
+                android:id="@+id/cbRegistrationShowPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Show Password"
+                android:layout_marginHorizontal="15dp"
+                />
+
+            <Button
+                android:id="@+id/btnRegistration_Signup"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Sign up"
+                android:clickable="true"
+                android:layout_marginHorizontal="40dp"
+                />
+
+            <TextView
+                android:id="@+id/tvRegistrationLogIn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Already have an account? Log in here"
+                android:textColor="@color/blue"
+                android:gravity="center"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

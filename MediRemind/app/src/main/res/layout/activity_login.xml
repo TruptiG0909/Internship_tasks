@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    tools:context=".LoginActivity"
+    android:background="@color/green">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:id="@+id/ivLogin"
+        android:src="@drawable/mediremind_logo"
+        />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/light_green"
+        android:elevation="15dp"
+        app:cardCornerRadius="50dp"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                android:gravity="center"
+                android:text="Login Page"
+                android:textColor="@color/black"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:layout_width="130dp"
+                android:layout_height="130dp"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                android:layout_gravity="center"
+                app:lottie_fileName="lottie_animation.json"
+                />
+
+            <EditText
+                android:id="@+id/etLoginUser"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_margin="10dp"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                android:hint="Enter Your Email ID."
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/etLoginPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="10dp"
+                android:hint="Enter Password"
+                android:inputType="textPassword"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/cbLoginHidePassword"
+                android:layout_marginHorizontal="10dp"
+                android:text="Show Password"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                android:layout_marginBottom="10dp"
+                />
+
+            <Button
+                android:id="@+id/btnLoginUser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:backgroundTint="@color/green"
+                android:text="Log in"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Forgot password?"
+                android:gravity="center"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                />
+
+            <Button
+                android:id="@+id/btnLoginCreateNewAcc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create a New Account"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp"
+                android:backgroundTint="@color/green"
+                android:fontFamily="@font/aref_ruqaa_ink"
+                />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/aref_ruqaa_ink"
+        android:gravity="center"
+        android:text="🩺MediRemind💊"
+        android:textColor="#000000"
+        android:textSize="24dp"
+        android:textStyle="bold" />
+
+</androidx.appcompat.widget.LinearLayoutCompat>
